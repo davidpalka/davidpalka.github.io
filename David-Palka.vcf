@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Pálka;David;;;
+FN:David Pálka
+ORG:SIRIUS FINANCE\, a.s.
+TITLE:Finanční specialista
+TEL;TYPE=WORK,CELL:+420775908836
+EMAIL;TYPE=WORK:david.palka@siriusfinance.cz
+ADR;TYPE=WORK:;;Vídeňská 63\, 1. patro;Brno;;639 00;Česká republika
+URL:https://www.siriusfinance.cz
+END:VCARD
